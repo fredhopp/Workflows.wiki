@@ -1,6 +1,7 @@
 ## Workflow
 
 ##### Disclaimer
+**This is a WIP / Placeholder**
 
 The following pages hopefully demonstrate a comprehensive CFX workflow based on experience gathered solely on the Vizio_Raccoon project at Jamm in July-October 2023. The process should be further refined and detailed.
 
