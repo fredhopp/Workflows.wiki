@@ -4,7 +4,9 @@
 
 The following pages hopefully demonstrate a comprehensive CFX workflow based on experience gathered solely on the Vizio_Raccoon project at Jamm in July-October 2023. The process should be further refined and detailed.
 
-It should be considered that all modeling revisions happen within Marvelous Designer. Attempts to further refine a piece of cloth with sculpting externally are a major hurdle in this workflow. (This video should discourage you from attempting to do so: [Troubleshooting Marvelous Designer Import Problems](https://www.youtube.com/watch?v=uzIrgL-EeeU&list=PLaHNGOAvlc5NiQ0yy1P02Dw4FCVCExrsY&index=3))
+It should be considered that all modeling revisions happen within Marvelous Designer. Attempts to further refine a piece of cloth with sculpting externally are a major hurdle in this workflow. (This video should discourage you from attempting to do so:  
+[Troubleshooting Marvelous Designer Import Problems](https://www.youtube.com/watch?v=uzIrgL-EeeU&list=PLaHNGOAvlc5NiQ0yy1P02Dw4FCVCExrsY&index=3))
+
 
 CFX steps should be considered sequentially in the order described here. Use "Page Navigation" on the left of this wiki page to help you get to your subject of interest.
 
@@ -44,7 +46,7 @@ Chose names according to common naming from the textile industry. When taking re
 <p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/image3.png "image_tooltip")
+<!-- ![alt_text](images/image3.png "image_tooltip") -->
 
 
 
@@ -101,7 +103,7 @@ Try to identify patterns that will never be seen and don't contribute to the ove
 
 Here is an example of what effectively kept for this Raccoon character:
 
-[231003 - Wiki Doc - CFX - Marvelous Designer - Trimming Garments - 01.mp4](https://drive.google.com/file/d/15m8nZoMfSznfQd9dBm78IJU8e9COdS4W/view?usp=drive_link)
+<!-- [231003 - Wiki Doc - CFX - Marvelous Designer - Trimming Garments - 01.mp4](https://drive.google.com/file/d/15m8nZoMfSznfQd9dBm78IJU8e9COdS4W/view?usp=drive_link) -->
 
 
 ##### Utility patterns
@@ -129,7 +131,7 @@ There is another example of utility pattern usage in this video:
 
 In order to keep the overall arrangement of the patterns and preserve how they all fit and look together during a performance, you should think about if some patterns can be sewn together to enforce that idea. This shows how a shirt's cuffs were stitches so as to not slip into a sweater's sleeves, and also how the visible part of a shirt was stitched to the collar of a sweater so we'd always have the neck area match the distinctive look of our neckline of the client approved turntable.
 
-[231004 - Wiki Doc - CFX - Marvelous Designer - Clever Stitches - 01.mp4](https://drive.google.com/file/d/15gal7AZwe_vYlk3Y3MdjSBfuFxDHYUdL/view?usp=drive_link)
+<!-- [231004 - Wiki Doc - CFX - Marvelous Designer - Clever Stitches - 01.mp4](https://drive.google.com/file/d/15gal7AZwe_vYlk3Y3MdjSBfuFxDHYUdL/view?usp=drive_link) -->
 
 
 ##### Present your work
@@ -145,7 +147,7 @@ Pick the following options (some you want to revert back once you're done screen
 <p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image7.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/image7.png "image_tooltip")
+<!-- ![alt_text](images/image7.png "image_tooltip") -->
 
 
 Choose a camera angle similar to your test-shot/turntable/shot, maximize the 3D viewport real estate and play the cached animation in loop mode, while screen capturing. The playback will likely be slower than real-time, and that's fine, we want to see what is happening. Include the pre-roll, as it shows its own set of cloth deformations. Trim your screen capture video to one loop, retime your screen capture if it is too slow, crop to the area of your character (no UI besides timeline, maybe). Share your mp4 on Slack with your lead.
@@ -250,23 +252,23 @@ Reasons to kick back publishes to the animation dpt.:
 
 These examples can't really be recovered from and should be kicked back to animation:
 
-[231005 - Wiki Doc - CFX - Anim Cleanup - Anim Kick Backs - 01.mp4](https://drive.google.com/file/d/15k9C7IB372a8bgg8nl4HSGGul98MeT4y/view?usp=drive_link)
+<!-- [231005 - Wiki Doc - CFX - Anim Cleanup - Anim Kick Backs - 01.mp4](https://drive.google.com/file/d/15k9C7IB372a8bgg8nl4HSGGul98MeT4y/view?usp=drive_link) -->
 
-[231005 - Wiki Doc - CFX - Anim Cleanup - Anim Kick Backs - 02.mp4](https://drive.google.com/file/d/15m4sXInt5bW48y6g6GYn_g94-7v08WoR/view?usp=drive_link)
+<!-- [231005 - Wiki Doc - CFX - Anim Cleanup - Anim Kick Backs - 02.mp4](https://drive.google.com/file/d/15m4sXInt5bW48y6g6GYn_g94-7v08WoR/view?usp=drive_link) -->
 
 
 ##### Fixes not requiring kick-backs
 
 The pre-roll frames' sole purpose is to help cfx. It should not become a source of much extra work for animators. If there are issues in the pre-roll frame range, some can be recovered from and by fixing them on your end. the pre-roll range (975-100**0**) never gets into the hand of lighters, so you can do whatever suits your needs. Here is an example of what can be done without involving the animation dpt.:
 
-[231006 - Wiki Doc - CFX - Anim Cleanup - Fixing Major Penetration Issues - 01.mp4](https://drive.google.com/file/d/15e60CtJu6OGUz6vkCrMnuV3ewnYhuFtg/view?usp=drive_link)
+<!-- [231006 - Wiki Doc - CFX - Anim Cleanup - Fixing Major Penetration Issues - 01.mp4](https://drive.google.com/file/d/15e60CtJu6OGUz6vkCrMnuV3ewnYhuFtg/view?usp=drive_link) -->
 
 
 ##### Match model pose in world space (including scale)
 
 You should never assume the first frame of pre-roll is the true model pose. Instead, rework the pre-roll you've been given to suit your needs.
 
-[231005 - Wiki Doc - CFX - Anim Cleanup - Preroll & Matching Model Pose - 01.mp4](https://drive.google.com/file/d/15jTD4ip7FkuCxWgppD52s7pcADKwBXH-/view?usp=drive_link)
+<!-- [231005 - Wiki Doc - CFX - Anim Cleanup - Preroll & Matching Model Pose - 01.mp4](https://drive.google.com/file/d/15jTD4ip7FkuCxWgppD52s7pcADKwBXH-/view?usp=drive_link) -->
 
 
 ##### Body Parts
@@ -289,20 +291,20 @@ head neck torso waist arm_L arm_R foreArm_L foreArm_R hand_L hand_R calf_L calf_
 
 [Group Mirror](#heading=h.8ghqzc1kjvgc) can help you propagate groups from one side to the other.
 
-[231006 - Wiki Doc - CFX - Anim Cleanup - Labeling Body Parts - 01.mp4](https://drive.google.com/file/d/15eUOpLDCuRL7nUqmvsVB_10FHseHnQdm/view?usp=drive_link)
+<!-- [231006 - Wiki Doc - CFX - Anim Cleanup - Labeling Body Parts - 01.mp4](https://drive.google.com/file/d/15eUOpLDCuRL7nUqmvsVB_10FHseHnQdm/view?usp=drive_link) -->
 
 Mesh penetrations with other objects
 
 Any sort of object that will act as a passive collider in the cloth sim will be exported along with the cleaned up character as a separate file. These colliders may need to be additionally animated in the pre-roll  frame range, and one needs to check for possible geometry penetrations with the character, and prepare allowance for the cloth to gather in-between character and collider.
 
-[231006 - Wiki Doc - CFX - Anim Cleanup - Penetration other objects - 01.mp4](https://drive.google.com/file/d/15ctfxAFI0pg5zgeC4H09c9g9utXvipNC/view?usp=drive_link)
+<!-- [231006 - Wiki Doc - CFX - Anim Cleanup - Penetration other objects - 01.mp4](https://drive.google.com/file/d/15ctfxAFI0pg5zgeC4H09c9g9utXvipNC/view?usp=drive_link) -->
 
 
 ##### Overall Delta Mush and Smoothing
 
 Delta Mush is at the heart of the cfx pre/post-sim process. It gets rid of most of the issues that could arise during simulation. DM and smoothing will make your character look slick like a 🐬. DM and Smooth affect the geometry in a major way and one has to be careful to preserve the performance and silhouette established by the animator. Make sure you pay special attention to ball joint areas like shoulders, elbows and knees, and try to preserve them as much as possible, as these are the ones that usually contribute the most to a character's silhouette.
 
-[231006 - Wiki Doc - CFX - Anim Cleanup - Overall DM & Smooth - 01.mp4](https://drive.google.com/file/d/15byJSupDjovCnWdA4iHHJGSulDT2hVkW/view?usp=drive_link)
+<!-- [231006 - Wiki Doc - CFX - Anim Cleanup - Overall DM & Smooth - 01.mp4](https://drive.google.com/file/d/15byJSupDjovCnWdA4iHHJGSulDT2hVkW/view?usp=drive_link) -->
 
 Detect mesh penetrations and compression
 
@@ -320,7 +322,7 @@ In order to properly address these joint areas manually, we want to prepare poin
 
 Combining both might help you keep better temporal consistency, as seen in this screen recording.
 
-[231006 - Wiki Doc - CFX - Anim Cleanup - Mesh penetrations and compression - 01.mp4](https://drive.google.com/file/d/15buBBrzUuFNeIvyj24YcBQo16f9mhyiF/view?usp=drive_link)
+<!-- [231006 - Wiki Doc - CFX - Anim Cleanup - Mesh penetrations and compression - 01.mp4](https://drive.google.com/file/d/15buBBrzUuFNeIvyj24YcBQo16f9mhyiF/view?usp=drive_link) -->
 
 
 ##### Detangling Joint Areas
@@ -376,7 +378,7 @@ This render mesh is not the exact mesh you'll be using as a passive collider for
 
 If asked by lighting, you can delete the polygons that will not be seen on screen, to make sure there won't be body mesh penetrations between cloth and body down the line.
 
-[231006 - Wiki Doc - CFX - Anim Cleanup - Revised body mesh for lighting - 01.mp4](https://drive.google.com/file/d/15_k7gjKgvjjxBY9ebE536T8BNRiQNwyJ/view?usp=drive_link)
+<!-- [231006 - Wiki Doc - CFX - Anim Cleanup - Revised body mesh for lighting - 01.mp4](https://drive.google.com/file/d/15_k7gjKgvjjxBY9ebE536T8BNRiQNwyJ/view?usp=drive_link) -->
 
 
 ### Shot based simulation in Marvelous Designer
@@ -424,7 +426,7 @@ It can happen that a sim is perfect from frame 975-1025, then suddenly everythin
 
 [Frame Average](#heading=h.tqxngo45pw66).
 
-[231004 - Wiki Doc - CFX - Marvelous Designer - Segmented Sim - 01.mp4](https://drive.google.com/file/d/15nzyCPcB8WzWZ4RS1unu2SLpUdKtcz-I/view?usp=drive_link)
+<!-- [231004 - Wiki Doc - CFX - Marvelous Designer - Segmented Sim - 01.mp4](https://drive.google.com/file/d/15nzyCPcB8WzWZ4RS1unu2SLpUdKtcz-I/view?usp=drive_link) -->
 
 
 ##### Sacrificing Garments for the greater good
@@ -505,7 +507,7 @@ Ingesting MD exports in houdini is fairly simply, but a few steps need to be tak
 * Delete any unwanted geometry (utility patterns, topstitches, etc...)
 * Transform the geometry back to animation space 
 
-[231007 - Wiki Doc - CFX - Post-Sim Cleanup - Ingesting MD caches - 01.mp4](https://drive.google.com/file/d/15Y_7WzPJ9V3iYQdLcHdQv5so4VMphSUq/view?usp=drive_link)
+<!-- [231007 - Wiki Doc - CFX - Post-Sim Cleanup - Ingesting MD caches - 01.mp4](https://drive.google.com/file/d/15Y_7WzPJ9V3iYQdLcHdQv5so4VMphSUq/view?usp=drive_link) -->
 
 
 #### Fixing jitters and bad cloth shapes
@@ -553,21 +555,21 @@ The following videos show some example techniques of how to fix jitter and penet
 
 Shows how to make two separately simulated sets of garments work together.
 
-[231007 - Wiki Doc - CFX - Post-Sim Cleanup - Fixing jitters and bad cloth shapes - 01.mp4](https://drive.google.com/file/d/15VhPpSuM8BWy3QeE49cC9vX5oLFzcvcu/view?usp=drive_link)
+<!-- [231007 - Wiki Doc - CFX - Post-Sim Cleanup - Fixing jitters and bad cloth shapes - 01.mp4](https://drive.google.com/file/d/15VhPpSuM8BWy3QeE49cC9vX5oLFzcvcu/view?usp=drive_link) -->
 
 
 ##### Jittery garments
 
 Garments get compressed in MD and start jittering as a result. A few ways to recover from it.
 
-[231008 - Wiki Doc - CFX - Post-Sim Cleanup - Fixing jitters and bad cloth shapes - 02.mp4](https://drive.google.com/file/d/16RDIetf0TEsDIeY0pQD9Q2qQVsPCUjj6/view?usp=drive_link)
+<!-- [231008 - Wiki Doc - CFX - Post-Sim Cleanup - Fixing jitters and bad cloth shapes - 02.mp4](https://drive.google.com/file/d/16RDIetf0TEsDIeY0pQD9Q2qQVsPCUjj6/view?usp=drive_link) -->
 
 
 ##### Introducing wrinkles, stealing folds
 
 One example of how delta mush can be used to "track" a shape onto a garment. In this case, the back of the sweater between the shoulders had a moment towards the end of the shot when it started to feel flat (especially after seeing it in lighting). Delta mush was used to steal a more interesting frame and reintroduce it in this area.
 
-[231007 - Wiki Doc - CFX - Post-Sim Cleanup - Stealing folds - 01.mp4](https://drive.google.com/file/d/15US8uUiiMiAT2yD96zusc0murTnVxQKB/view?usp=drive_link)
+<!-- [231007 - Wiki Doc - CFX - Post-Sim Cleanup - Stealing folds - 01.mp4](https://drive.google.com/file/d/15US8uUiiMiAT2yD96zusc0murTnVxQKB/view?usp=drive_link) -->
 
 
 #### Point deforming entire garments
@@ -578,7 +580,7 @@ It won't have cloth dynamics, but it might not stand out as static, as all other
 
 Here an example of point deforming a tie:
 
-[231008 - Wiki Doc - CFX - Post-Sim Cleanup - Point deforming entire garments - 01.mp4](https://drive.google.com/file/d/16RCHhouVqetDmCvik6b-ycqtzGsJSsah/view?usp=drive_link)
+<!-- [231008 - Wiki Doc - CFX - Post-Sim Cleanup - Point deforming entire garments - 01.mp4](https://drive.google.com/file/d/16RCHhouVqetDmCvik6b-ycqtzGsJSsah/view?usp=drive_link) -->
 
 
 #### Additional Vellum Sims
@@ -587,11 +589,11 @@ Some looser garments may require additional animation when point deforming is ma
 
 Here is an example of a lose part of a scarf being simmed in vellum:
 
-[231008 - Wiki Doc - CFX - Post-Sim Cleanup - Additional Vellum Sims - 01.mp4](https://drive.google.com/file/d/16QwQ8afUvU90_yKY5fqq95ktNjwsMNd-/view?usp=drive_link)
+<!-- [231008 - Wiki Doc - CFX - Post-Sim Cleanup - Additional Vellum Sims - 01.mp4](https://drive.google.com/file/d/16QwQ8afUvU90_yKY5fqq95ktNjwsMNd-/view?usp=drive_link) -->
 
 Here is another example showing how to extend a good MD simulation further, by using vellum and its convenient constraints:
 
-[231008 - Wiki Doc - CFX - Post-Sim Cleanup - Additional Vellum Sims - 02.mp4](https://drive.google.com/file/d/16NtZdCwqitxJ_6t0lhhVKMopQ5d8fnId/view?usp=drive_link)
+<!-- [231008 - Wiki Doc - CFX - Post-Sim Cleanup - Additional Vellum Sims - 02.mp4](https://drive.google.com/file/d/16NtZdCwqitxJ_6t0lhhVKMopQ5d8fnId/view?usp=drive_link) -->
 
 
 #### Checking all garments together for penetrations
@@ -661,7 +663,7 @@ matrix xform = primuv(1, 'xform', i@tgt_prim, v@tgt_uv);
 
 v@P = v@P*invert(4@xform_rest) * xform;
 
-[231008 - Wiki Doc - CFX - Post-Sim Cleanup - Wrapping Render Geometry - 01.mp4](https://drive.google.com/file/d/16POmMGEMYG5srXG6r-CK15vF8hgq2NNI/view?usp=drive_link)
+<!-- [231008 - Wiki Doc - CFX - Post-Sim Cleanup - Wrapping Render Geometry - 01.mp4](https://drive.google.com/file/d/16POmMGEMYG5srXG6r-CK15vF8hgq2NNI/view?usp=drive_link) -->
 
 
 ### Knitted garments
@@ -684,7 +686,7 @@ While this step is not a cfx task per-se, since cfx is responsible for providing
 ![alt_text](images/image16.png "image_tooltip")
 
 
-[231008 - Wiki Doc - CFX - Knitted garments - 01.mp4](https://drive.google.com/file/d/16IFFgd3Ck0pIZKfSmJwwc373WN0T80nr/view?usp=drive_link)
+<!-- [231008 - Wiki Doc - CFX - Knitted garments - 01.mp4](https://drive.google.com/file/d/16IFFgd3Ck0pIZKfSmJwwc373WN0T80nr/view?usp=drive_link) -->
 
 
 ---
@@ -707,8 +709,8 @@ They currently live under: Tab Menu/fred, as defined by Interactive/Shelf Tools/
 <p id="gdcalert36" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image17.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert37">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 
-![alt_text](images/image17.png "image_tooltip")
-[ ](http://wiki.jammvisual.com/uploads/images/gallery/2023-09/image-1696005828760.png)
+<!-- ![alt_text](images/image17.png "image_tooltip")
+[ ](http://wiki.jammvisual.com/uploads/images/gallery/2023-09/image-1696005828760.png) -->
 
 <p id="gdcalert37" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image18.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert38">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
@@ -788,7 +790,7 @@ For example : Raccoon cloth were organized as follows
 ![alt_text](images/image22.png "image_tooltip")
 
 
-[230929 - Houdini Tools - Blast By Uv Range - 01.mp4](https://drive.google.com/file/d/16DQrNaBikmzhtcwB1EsUXsFFnk_GbCGV/view?usp=drive_link)
+<!-- [230929 - Houdini Tools - Blast By Uv Range - 01.mp4](https://drive.google.com/file/d/16DQrNaBikmzhtcwB1EsUXsFFnk_GbCGV/view?usp=drive_link) -->
 
 This will delete geometry within a rectangular patch of uv coordinates. This is useful for geometry with consistent UVs but inconsistent point counts, or when incoming @path is likely to change.
 
@@ -1010,7 +1012,7 @@ Issues, limitations:
 ![alt_text](images/image32.png "image_tooltip")
 
 
-[230930 - Houdini Tools - Frame Average - Demo - 01.mp4](https://drive.google.com/file/d/167lKbjWV1wjyFaa9WyANz2FHsYrpiimK/view?usp=drive_link)
+<!-- [230930 - Houdini Tools - Frame Average - Demo - 01.mp4](https://drive.google.com/file/d/167lKbjWV1wjyFaa9WyANz2FHsYrpiimK/view?usp=drive_link) -->
 
 Useful for getting rid of mesh jittering.
 
@@ -1043,7 +1045,7 @@ Issues, limitations:
 ![alt_text](images/image33.png "image_tooltip")
 
 
-[230930 - Houdini Tools - Frame Interpolate - Demo - 01.mp4](https://drive.google.com/file/d/165f68VEnUGKx4F4QaUQZws6dwhDDXrs7/view?usp=drive_link)
+<!-- [230930 - Houdini Tools - Frame Interpolate - Demo - 01.mp4](https://drive.google.com/file/d/165f68VEnUGKx4F4QaUQZws6dwhDDXrs7/view?usp=drive_link) -->
 
 Used  to compensate for sudden changes in shape or "skip over" time segment that have a lot of jitter but interpolating between two boundary frames. If the mesh get unrealistically distorted due to linear interpolation, Delta Mush can help recover the original shape in a 2 step DM process (**Coarse:** recover large features, **Fine**: fix smaller jaggedness)
 
@@ -1068,7 +1070,7 @@ Used  to compensate for sudden changes in shape or "skip over" time segment that
 ![alt_text](images/image34.png "image_tooltip")
 
 
-[230930 - Houdini Tools - Group Boundary - Demo - 01.mp4](https://drive.google.com/file/d/164e7qD7ZwuwpUQsqwkJHOA8PHd9lRBH8/view?usp=drive_link)
+<!-- [230930 - Houdini Tools - Group Boundary - Demo - 01.mp4](https://drive.google.com/file/d/164e7qD7ZwuwpUQsqwkJHOA8PHd9lRBH8/view?usp=drive_link) -->
 
 Creates a point/prim/edge group containing the boundaries/border/fringe/contour of the input group.
 
@@ -1116,7 +1118,7 @@ More of a convenience tool to quickly create a group from a float attribute base
 ![alt_text](images/image36.png "image_tooltip")
 
 
-[230930 - Houdini Tools - Mask from group - demo - 01.mp4](https://drive.google.com/file/d/15zweJd1gSUDc7NG65MsxPPpN27pQgzqk/view?usp=drive_link)
+<!-- [230930 - Houdini Tools - Mask from group - demo - 01.mp4](https://drive.google.com/file/d/15zweJd1gSUDc7NG65MsxPPpN27pQgzqk/view?usp=drive_link) -->
 
 Creates a float attribute (usually used as mask) from a group. This node has 2 falloff option : **Inner** and **Outer **that can be further refined with remap options. Since distance is calculated <span style="text-decoration:underline;">along</span> the geometry , a reference is required to ensure temporal consistency.
 
@@ -1141,7 +1143,7 @@ Together with _Group From Mask,_ a user shouldn't have to worry too much about h
 ![alt_text](images/image37.png "image_tooltip")
 
 
-[230930 - Houdini Tools - Mask expand - demo - 01.mp4](https://drive.google.com/file/d/162eOUSbzoFQDb_w4m3SqPsjO_bdVipiN/view?usp=drive_link)
+<!-- [230930 - Houdini Tools - Mask expand - demo - 01.mp4](https://drive.google.com/file/d/162eOUSbzoFQDb_w4m3SqPsjO_bdVipiN/view?usp=drive_link) -->
 
 There are 2 methods: **Expand**, **Smooth/Remap**
 
@@ -1177,7 +1179,7 @@ Issues, limitations:
 ![alt_text](images/image38.png "image_tooltip")
 
 
-[230930 - Houdini Tools - Group Mirror - demo - 01.mp4](https://drive.google.com/file/d/164QRCnvXGKZiNGIGILAmU2WeXd7sBuAh/view?usp=drive_link)
+<!-- [230930 - Houdini Tools - Group Mirror - demo - 01.mp4](https://drive.google.com/file/d/164QRCnvXGKZiNGIGILAmU2WeXd7sBuAh/view?usp=drive_link) -->
 
 This tool will try to replicate groups created for one side of a geometry to the other side and rename them according to "L"-> "R"
 
@@ -1222,7 +1224,7 @@ Issues, limitations:
 ![alt_text](images/image39.png "image_tooltip")
 
 
-[231001 - Houdini Tools - Joint Section - demo - 01.mp4](https://drive.google.com/file/d/15voHe_fmMS8uBSfzWw3eY-tVmY1vNTSs/view?usp=drive_link)
+<!-- [231001 - Houdini Tools - Joint Section - demo - 01.mp4](https://drive.google.com/file/d/15voHe_fmMS8uBSfzWw3eY-tVmY1vNTSs/view?usp=drive_link) -->
 
 **Group**: a selection of a few prims  spanning across two groups (found). It is best to select 2 consecutive polygons spanning across 2 "body parts" group, opposite from an area that needs to be detangled.
 
@@ -1260,7 +1262,7 @@ Issues, limitations:
 ![alt_text](images/image40.png "image_tooltip")
 
 
-[231001 - Houdini Tools - Joint Detangle - demo - 01.mp4](https://drive.google.com/file/d/15vRIsTveydTX_IPvbgOmXfKMCPFN9-EK/view?usp=drive_link)
+<!-- [231001 - Houdini Tools - Joint Detangle - demo - 01.mp4](https://drive.google.com/file/d/15vRIsTveydTX_IPvbgOmXfKMCPFN9-EK/view?usp=drive_link) -->
 
 Along with 
 
@@ -1295,9 +1297,9 @@ Issues, limitations:
 ![alt_text](images/image41.png "image_tooltip")
 
 
-[231001 - Houdini Tools - Post Sculpt - demo - 01.mp4](https://drive.google.com/file/d/15vL54hZtL1TXFj9F6qKwcF5n6qRoOQaD/view?usp=drive_link)
+<!-- [231001 - Houdini Tools - Post Sculpt - demo - 01.mp4](https://drive.google.com/file/d/15vL54hZtL1TXFj9F6qKwcF5n6qRoOQaD/view?usp=drive_link)
 
-[231001 - Houdini Tools - Post Sculpt - demo - 02.mp4](https://drive.google.com/file/d/15scYMSa94cASerpmfRaXwb1k5KowPjJC/view?usp=drive_link)
+[231001 - Houdini Tools - Post Sculpt - demo - 02.mp4](https://drive.google.com/file/d/15scYMSa94cASerpmfRaXwb1k5KowPjJC/view?usp=drive_link) -->
 
 This tool is  useful for both anim pre-sim cleanup and post-sim cloth cleanup.
 
@@ -1410,14 +1412,14 @@ It can serve as a quick check to see if a version is old, or if the .abc has bee
 ![alt_text](images/image46.png "image_tooltip")
 
 
-[231005 - Houdini Tools - JVX Read Info - demo - 01.mp4](https://drive.google.com/file/d/15jpCdtT3sWBi3gJbqTk4OCy4X1CIBqaF/view?usp=drive_link) 
+<!-- [231005 - Houdini Tools - JVX Read Info - demo - 01.mp4](https://drive.google.com/file/d/15jpCdtT3sWBi3gJbqTk4OCy4X1CIBqaF/view?usp=drive_link)  -->
 
 
 ### CursorBox
 
-[231001 - Houdini Tools - CursorBox - demo - 01.mp4](https://drive.google.com/file/d/15tId06POc9iyM9tWnYt1Ftocf3fPUbS4/view?usp=drive_link)
+<!-- [231001 - Houdini Tools - CursorBox - demo - 01.mp4](https://drive.google.com/file/d/15tId06POc9iyM9tWnYt1Ftocf3fPUbS4/view?usp=drive_link) -->
 
-[231001 - Houdini Tools - CursorBox - demo - 02.mp4](https://drive.google.com/file/d/15tv6AiLM641YqdQfODouAU7GtKl-VVli/view?usp=drive_link)
+<!-- [231001 - Houdini Tools - CursorBox - demo - 02.mp4](https://drive.google.com/file/d/15tv6AiLM641YqdQfODouAU7GtKl-VVli/view?usp=drive_link) -->
 
 This is a shelf tool that is best assigned to a keyboard shortcut. It is meant to be a sort of toolbox one carries around a network, summoning it by hitting a shortcut. It becomes useful when networks become cumbersome to navigate even with bookmarks, and when jumping around or zooming in/out and panning gets tiring.
 
